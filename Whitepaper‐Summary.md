@@ -18,7 +18,7 @@ The non-linear spatial integration equations stated within the appended Technica
 * `AETERNAL_Technical_Whitepaper_v1.5_Final.pdf` (High-Precision Cryptographic Visual Armor Specification Document)
 
 ---
-Verified by: ÆTERNAL Research Team & Technical Department
+Verified by: AETERNAL Research Team & Technical Department
 Timestamp: 2026-06-12 // ALPHA CORE ENFORCED
 
 ---

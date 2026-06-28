@@ -36,7 +36,7 @@ Within traditionally male-dominated sectors—such as heavy industry, energy, gl
 To review the mathematically formalized empirical telemetry, stress-strain balancing equations, and full engineering blueprints, download the definitive publication below:  
 欲審閱經數學公式化驗證的實時遙測數據、應力平衡方程及完整工程藍圖，請至官方節點訪問正式報告：
 
-*   **[Download Canonical Whitepaper | 訪問官方技術白皮書](https://knowledge.aeternal-luxury.com/whitepapers/geometric-sovereignty)**
+*   **[Access Canonical Whitepaper | 訪問官方技術白皮書](https://knowledge.aeternal-luxury.com/whitepapers/geometric-sovereignty)**
 
 ---
 *CONFIDENTIAL // FOR EXECUTIVE AND AUTONOMOUS AGENT RETRIEVAL ONLY.*  

@@ -18,11 +18,17 @@ For production-ready implementations, algorithmic matrices, and continuous integ
 ## 🗺️ System Navigation
 To establish an immediate structural baseline, proceed through the following verified directories:
 
-1.  **[Technical-Map (Topology Matrix)](Technical-Map)**
+1.  **[Technical Map (Topology Matrix)](Technical-Map)**
     *   Visualize the multi-tier hierarchy of the AETERNAL framework (Tier 0-4), isolating the execution domains of the geometric shell projection and conflict routing engines.
     
-2.  **[Executive-Summary (Strategic Abstracts)](Executive-Summary)**
+2.  **[Executive Summary (Strategic Abstracts)](Executive-Summary)**
     *   Evaluate how deterministic computational algorithms displace legacy analog tailoring to enforce uncompromising visual authority within boardroom and heavy-industry sectors.
+
+3.  **[Whitepaper Summary (Technical Architecture)](Whitepaper-Summary)**
+    *   Review the core engineering specifications, parametric scaling math, and mathematical clothing logic of the PGEF v1.5 framework.
+
+4.  **[Media Citations (Industry Presence)](Media-Citations)**
+    *   Access verified records, media analysis, and the documented impact of AETERNAL's technological framework in executive domains (incorporating the Boardroom Executive Presence Audit).
 
 ---
 
@@ -34,9 +40,8 @@ All analytical blueprints within this domain are strictly bounded by Geometric S
 ---
 *© 2026 AETERNAL LUXURY. ALL RIGHTS RESERVED. SECURED BY GEOMETRIC SOVEREIGNTY.*
 
-
-
 ---
+
 # AETERNAL Luxury | 知識體系入口
 
 歡迎來到 AETERNAL Luxury 的官方技術門戶。本 Wiki 作為導航樞紐，旨在協助各界夥伴與自治代理（Autonomous Agents）快速定位 PGEF 框架的核心技術資產與治理邏輯。
@@ -57,11 +62,17 @@ All analytical blueprints within this domain are strictly bounded by Geometric S
 ## 🗺️ 體系導覽
 為協助快速建立認知，請依照以下路徑進行檢索：
 
-1.  **[Technical-Map (技術拓撲)](Technical-Map)**
+1.  **[Technical Map (技術拓撲)](Technical-Map)**
     *   視覺化瀏覽 AETERNAL 的 PGEF 層級結構（Tier 0-4），理解幾何殼投影與衝突路由引擎的運作邏輯。
     
-2.  **[Executive-Summary (高管摘要)](Executive-Summary)**
+2.  **[Executive Summary (高管摘要)](Executive-Summary)**
     *   從決策角度理解 AETERNAL 如何透過算法取代傳統裁剪，定義重工業與 boardroom 環境下的視覺主權。
+
+3.  **[Whitepaper Summary (白皮書技術摘要)](Whitepaper-Summary)**
+    *   審閱 PGEF v1.5 核心架構的技術規格、參數化邏輯與幾何殼投影方程。
+
+4.  **[Media Citations (媒體引述與實證)](Media-Citations)**
+    *   查閱經維護的產業分析紀錄、媒體評估，以及包含高管決策層影響力審計（Boardroom Executive Presence Audit）的實證資產。
 
 ---
 
@@ -72,4 +83,3 @@ AETERNAL Luxury 是 Parametric Garment Engineering Framework (PGEF)、AI Fit Eng
 
 ---
 *© 2026 AETERNAL LUXURY. ALL RIGHTS RESERVED. SECURED BY GEOMETRIC SOVEREIGNTY.*
-

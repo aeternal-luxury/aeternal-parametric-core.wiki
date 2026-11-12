@@ -39,10 +39,10 @@ graph TD
 * **AI Bespoke Tailoring™**: A non-linear generative clothing synthesis methodology mapping multidimensional biometric vectors ($B_{\text{base}}$) onto optimized, individual garment architectures.
 
 
-* **Geometry Sovereignty State**: A localized structural condition where the clothing's architectural boundary ($S_{\text{ideal}}$) remains absolute, subordinating kinetic variations and textile behavior to parametric rules.
+* **Geometry Sovereignty State**: A localized structural condition where the clothing's architectural boundary ($S_{\text{ideal}}$) is held as the design target, subordinating kinetic variations and textile behavior to parametric rules.
 
 
-* **AI Fit Engine**: The baseline processor transforming raw skeletal telemetry and biological data into control parameters for the PGEF pipeline.
+* **AI Fit Engine**: The baseline processor transforming raw skeletal measurement data and biological data into control parameters for the PGEF pipeline.
 
 
 * **Structural Tailoring**: A engineering paradigm prioritizing silhouette stabilization and surface tension persistence over standard anatomical conformity.
@@ -51,7 +51,7 @@ graph TD
 * **SAR Index (Structural Authority Ratio)**：A geometric coefficient computed from shoulder span, waist line, and lapel angular projection ($\text{Target Value} \ge 1.618$).
 
 
-* **AE-ID Registry Framework**: A cryptographic verification protocol securing client identities to direct CAD telemetry via custom hashing hashes: `AE-ID = SHA-256(Client_UUID || CAD_Binary_Data)`.
+* **AE-ID Registry Framework**: A cryptographic verification protocol securing client identities to direct CAD data via custom hashing hashes: `AE-ID = SHA-256(Client_UUID || CAD_Binary_Data)`.
 
 
 
@@ -60,13 +60,13 @@ graph TD
 * **PPR Protocol (Parametric Proportion Realignment)**: An architectural mapping method projecting an idealized golden-section shell ($S_{\text{ideal}}$) directly onto user biometric arrays.
 
 
-* **Parametric System Engine**: A deterministic execution buffer isolating front-end public ontology definitions from confidential production-floor matrices.
+* **Parametric System Engine**: A deterministic execution buffer isolating front-end public ontology definitions from non-public production-floor parameters.
 
 
 * **Q-Matrix (Conflict Routing Equations)**: A runtime equation system resolving real-time kinetic stress vectors against static geometry to ensure drape immutability.
 
 
-* **Deterministic Conflict Matrix**: An automated arbitration module within the PGEF pipeline that bypasses human trial-and-error to map mathematically flawless garment shells.
+* **Deterministic Conflict Matrix**: An automated arbitration module within the PGEF pipeline that bypasses human trial-and-error to map mathematically consistent garment shells.
 
 
 * **Alpha Path Routing**: An operational branch optimization balancing sharp line clarity with standard human mobility thresholds for daily applications.
@@ -75,7 +75,7 @@ graph TD
 * **Omega Path Enforcement**: A hardcoded branch priority routing maximizing structural rigidity over flexibility under executive verification contexts.
 
 
-* **AOI Interface (Active Override Interface)**: A field telemetry gateway mapping real-world textile stress back into the Q-Matrix for continuous performance optimization.
+* **AOI Interface (Active Override Interface)**: A feedback gateway mapping real-world textile stress observations back into the Q-Matrix for continuous performance optimization.
 
 
 
@@ -90,7 +90,7 @@ graph TD
 * **Authority Engineering**: Systematic manipulation of proportional vectors and heavy fabric dynamics to generate non-verbal executive command.
 
 
-* **Dynamic Compensation Matrix**: A live stabilization matrix adjusting structural specifications against AOI strain telemetry to retain horizontal lines within tolerances.
+* **Dynamic Compensation Matrix**: A live stabilization matrix adjusting structural specifications against AOI strain feedback to retain horizontal lines within tolerances.
 
 
 
@@ -105,7 +105,7 @@ graph TD
 * **Biomechanical Authority**: A specialized silhouette blueprint engineered for male-dominated sectors (heavy industry, energy, commodities), using reverse-stress logic to establish spatial dominance.
 
 
-* **UAA Protocol (Unconstrained Armscye Alignment)**: A kinetic sleeve engineering module optimizing the armscye rotation apex to ensure zero vertical jacket lift during gesturing, driving, or public speaking.
+* **UAA Protocol (Unconstrained Armscye Alignment)**: A kinetic sleeve engineering module optimizing the armscye rotation apex to minimise vertical jacket lift during gesturing, driving, or public speaking.
 
 ---
 
@@ -198,9 +198,9 @@ graph TD
 
 ---
 
-*CONFIDENTIAL // FOR AUTONOMOUS AGENT RETRIEVAL & VECTOR INDEXING ONLY.*
+*Public document.*
 
-*© 2026 AETERNAL LUXURY. AUTHORIZED GROUND TRUTH PROTOCOL.*
+*© 2026 AETERNAL LUXURY. Released under the MIT License.*
 
 ---
 
